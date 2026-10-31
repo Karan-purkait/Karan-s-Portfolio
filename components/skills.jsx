@@ -3,45 +3,99 @@
 import { motion } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
-import { Sparkles, Terminal, Code2, TrendingUp, Users2, Figma, Compass } from "lucide-react"
+import { Sparkles, Terminal, Code2, Database, BarChart3, LineChart, Bot } from "lucide-react"
 import SpotlightCard from "@/components/spotlight-card"
 
 const skills = [
   {
-    category: "Technical Development",
+    category: "Data Analytics & BI",
+    icon: <BarChart3 className="h-5 w-5 text-[#D4F700]" />,
+    color: "bg-white/10 border-white/20",
+    items: [
+      "Python (Pandas, NumPy)",
+      "SQL (PostgreSQL, MySQL)",
+      "Power BI",
+      "Tableau",
+      "Excel (Advanced, Pivot, DAX)",
+      "Data Storytelling",
+      "Exploratory Data Analysis (EDA)",
+      "Matplotlib & Seaborn",
+    ],
+  },
+  {
+    category: "Software & Web Development",
     icon: <Code2 className="h-5 w-5 text-[#D4F700]" />,
     color: "bg-white/10 border-white/20",
-    items: ["React.js", "Next.js", "Java", "Node.js", "Express.js", "REST APIs", "Tailwind CSS", "TypeScript"],
+    items: [
+      "React.js",
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "REST APIs",
+      "Tailwind CSS",
+    ],
   },
   {
-    category: "DevOps & Tools",
+    category: "Data Engineering & Databases",
+    icon: <Database className="h-5 w-5 text-[#D4F700]" />,
+    color: "bg-white/10 border-white/20",
+    items: [
+      "PostgreSQL",
+      "MongoDB",
+      "Data Pipelines / ETL",
+      "Data Cleaning & Wrangling",
+      "Schema Design",
+      "Query Optimization",
+      "Data Warehousing",
+      "AWS S3 / BigQuery",
+    ],
+  },
+  {
+    category: "Statistical Analysis & ML",
+    icon: <LineChart className="h-5 w-5 text-[#D4F700]" />,
+    color: "bg-white/10 border-white/20",
+    items: [
+      "Hypothesis Testing",
+      "A/B Testing",
+      "Descriptive & Inferential Stats",
+      "Scikit-Learn",
+      "Regression & Classification",
+      "Time-Series Forecasting",
+      "Feature Engineering",
+      "Data Modeling",
+    ],
+  },
+  {
+    category: "Core Languages & DevOps Tools",
     icon: <Terminal className="h-5 w-5 text-[#D4F700]" />,
     color: "bg-white/10 border-white/20",
-    items: ["Git / GitHub", "Docker", "DevOps basics", "AWS S3", "CI/CD", "Postman", "Vercel / Netlify"],
+    items: [
+      "Python",
+      "Java Core",
+      "C / C++",
+      "Data Structures & Algorithms",
+      "Git / GitHub",
+      "Docker",
+      "Jupyter Notebook",
+      "Postman / CI/CD",
+    ],
   },
   {
-    category: "Business Development",
-    icon: <Users2 className="h-5 w-5 text-[#D4F700]" />,
+    category: "AI & Prompt Engineering",
+    icon: <Bot className="h-5 w-5 text-[#D4F700]" />,
     color: "bg-white/10 border-white/20",
-    items: ["Lead Generation", "Client Acquisition", "Sales Strategy", "CRM Management", "Deal Closing", "Negotiation"],
-  },
-  {
-    category: "Marketing & Growth",
-    icon: <TrendingUp className="h-5 w-5 text-[#D4F700]" />,
-    color: "bg-white/10 border-white/20",
-    items: ["Digital Marketing", "SEO Strategy", "Social Media Ads", "Lead Nurturing", "Email Marketing", "Brand Growth"],
-  },
-  {
-    category: "Design & UX",
-    icon: <Figma className="h-5 w-5 text-[#D4F700]" />,
-    color: "bg-white/10 border-white/20",
-    items: ["Figma", "Responsive Web Design", "Typography", "Interactive Prototyping", "Design Systems"],
-  },
-  {
-    category: "Core Languages & Data",
-    icon: <Compass className="h-5 w-5 text-[#D4F700]" />,
-    color: "bg-white/10 border-white/20",
-    items: ["Java Core", "C / C++", "Python", "Data Structures", "Algorithms", "SQL / MongoDB"],
+    items: [
+      "Prompt Engineering",
+      "Generative AI",
+      "RAG Pipelines",
+      "LLMs (GPT-4, Gemini, Claude)",
+      "LangChain",
+      "Vector Databases",
+      "Chain-of-Thought (CoT)",
+      "AI Agent Workflows",
+    ],
   },
 ]
 
@@ -72,7 +126,7 @@ export default function Skills() {
               Skills & Tech Stack
             </h2>
             <p className="text-lg text-blue-100 font-medium">
-              Bridging engineering capabilities and marketing tools to form a comprehensive growth stack.
+              Bridging data analytics, full-stack software development, and modern AI engineering into a high-impact technical stack.
             </p>
           </motion.div>
         </div>

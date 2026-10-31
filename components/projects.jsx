@@ -10,8 +10,59 @@ import SpotlightCard from "@/components/spotlight-card"
 
 const projects = [
   {
+    title: "Xadir–Talia Systems",
+    category: "development",
+    categories: ["development"],
+    description: "Developed a fintech utility vending platform for Xadir–Talia Systems by integrating the VTPass payment gateway to enable real-time electricity token vending, airtime recharge, mobile data purchases, and digital payment services with a scalable admin portal.",
+    image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&q=80&w=800",
+    tags: ["React.js", "Node.js", "Express.js", "VTPass API", "MongoDB", "REST APIs"],
+    liveLink: "https://xadir-talia.com",
+    githubLink: "#",
+  },
+  {
+    title: "KRIT Consultancy",
+    category: "development",
+    categories: ["development", "data"],
+    description: "Developed a modern, responsive corporate platform for KRIT Consultancy, showcasing AI, Cloud, Data Analytics, Robotics & IoT solutions with an intuitive user experience, telemetry dashboards, and optimized performance.",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
+    tags: ["React", "Tailwind CSS", "Data Analytics", "Cloud Arch", "UI/UX"],
+    liveLink: "https://kritconsultancy.com",
+    githubLink: "#",
+  },
+  {
+    title: "UNIDUS",
+    category: "development",
+    categories: ["development", "data"],
+    description: "Engineered an integrated solutions and services web platform for UNIDUS (unidus.co.in), featuring property and facility management systems, building automation dashboards, security telemetry, and automated operational pipelines.",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    tags: ["Next.js", "Facility Telemetry", "IoT Systems", "React", "Tailwind CSS"],
+    liveLink: "https://unidus.co.in",
+    githubLink: "#",
+  },
+  {
+    title: "SynXCloud",
+    category: "development",
+    categories: ["development"],
+    description: "Architected a full-cycle cloud & software development platform for SynXCloud, delivering tailored digital product engineering, scalable cloud backend microservices, and interactive client administration portals.",
+    image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=800",
+    tags: ["Cloud Architecture", "Next.js", "Node.js", "API Systems", "DevOps"],
+    liveLink: "https://synxcloud.in",
+    githubLink: "#",
+  },
+  {
+    title: "TitanoOS Telemetry",
+    category: "data",
+    categories: ["data", "development"],
+    description: "A comprehensive fleet management and robotics telemetry platform featuring real-time telemetry streaming, sensor log analytics, historical playback, and automated time-series data ingestion jobs.",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+    tags: ["Next.js", "Data Telemetry", "Node.js", "AWS S3", "Time-Series Data"],
+    liveLink: "#",
+    githubLink: "#",
+  },
+  {
     title: "BECS Store",
     category: "development",
+    categories: ["development"],
     description: "Developed an e-commerce platform for BECS to enable customers to browse and purchase electronics components, IoT devices, automation hardware, development boards, and smart kits with an integrated secure checkout flow.",
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800",
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
@@ -19,26 +70,19 @@ const projects = [
     githubLink: "#",
   },
   {
-    title: "Lumière Restaurant",
+    title: "BECS Training Institute (EduVerse)",
     category: "development",
-    description: "Designed and developed a premium restaurant website featuring an elegant user interface, interactive menu, online reservation system, gallery, promotional events, and responsive layouts to provide a seamless digital dining experience across all devices.",
-    image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=800",
-    tags: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS"],
-    liveLink: "https://lumiere-resturent.vercel.app",
-    githubLink: "#",
-  },
-  {
-    title: "Xadir–Talia Systems",
-    category: "development",
-    description: "Developed a fintech utility vending platform for Xadir–Talia Systems by integrating the VTPass payment gateway to enable real-time electricity token vending, airtime recharge, mobile data purchases, cable TV subscriptions, and other digital payment services through a secure, scalable administration dashboard.",
-    image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&q=80&w=800",
-    tags: ["React.js", "Node.js", "Express.js", "VTPass API", "MongoDB"],
-    liveLink: "https://xadir-talia.com",
+    categories: ["development"],
+    description: "Developed a modern, responsive EdTech and learning management platform for BECS EduVerse to showcase courses, manage professional training cohorts, and track student enrollment analytics.",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Learning Analytics", "Tailwind CSS"],
+    liveLink: "https://eduverse.becsofficial.com/",
     githubLink: "#",
   },
   {
     title: "BECS Corporate Website",
     category: "development",
+    categories: ["development"],
     description: "Developed the official corporate website for BECS to showcase the company's capabilities in electronics engineering, industrial automation, IoT, embedded systems, consultancy, and technical training.",
     image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=800",
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
@@ -46,84 +90,33 @@ const projects = [
     githubLink: "#",
   },
   {
+    title: "Happy Care AI Platform",
+    category: "data",
+    categories: ["data", "development"],
+    description: "An AI-enabled disease prediction and clinical data analytics platform integrated with a comprehensive healthcare management system for patient telemetry and diagnostic insights.",
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800",
+    tags: ["AI/ML", "Python", "Data Analytics", "Healthcare Tech", "React"],
+    liveLink: "#",
+    githubLink: "#",
+  },
+  {
     title: "The CodeBird Platform",
     category: "development",
-    description: "A dynamic platform showcasing CodeBird’s events, projects, and member achievements with a user-friendly and responsive design.",
+    categories: ["development"],
+    description: "A dynamic tech community platform showcasing CodeBird’s events, open-source projects, and member achievements with a user-friendly and responsive design.",
     image: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&q=80&w=800",
     tags: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
     liveLink: "https://thecodebirdofficial.vercel.app/",
     githubLink: "https://github.com/Karan-purkait/The-CodeBird",
   },
   {
-    title: "BECS Training Institute (EduVerse)",
+    title: "Lumière Restaurant",
     category: "development",
-    description: "Developed a modern, responsive EdTech and learning management platform for BECS EduVerse to showcase courses, manage professional training programs, and enable online student enrollments.",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800",
-    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
-    liveLink: "https://eduverse.becsofficial.com/",
-    githubLink: "#",
-  },
-  {
-    title: "TitanoOS Telemetry",
-    category: "development",
-    description: "A comprehensive fleet management and robotics telemetry platform with real-time tracking, historical playback, and automated ingestion jobs.",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
-    tags: ["Next.js", "Node.js", "AWS S3", "Tailwind CSS"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "Happy Care AI Platform",
-    category: "development",
-    description: "An AI-enabled disease and medicine prediction platform integrated with a comprehensive hospital management system for patient care.",
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800",
-    tags: ["AI/ML", "React", "Node.js", "Healthcare Tech"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "SaaS Lead Gen Campaign",
-    category: "marketing",
-    description: "Designed and executed a cold outbound email prospecting campaign that delivered a 28% reply rate and generated 85+ sales-qualified leads.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
-    tags: ["Lead Gen", "Cold Email", "CRM", "Sales Funnel"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "Martensite Brand Strategy & SEO",
-    category: "marketing",
-    description: "Formulated and executed the search presence strategy, restructuring product pages and designing keyword clusters to grow traffic by 150%.",
-    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800",
-    tags: ["SEO Strategy", "Content Plan", "Brand Mapping"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "B2B Client Acquisition Engine",
-    category: "marketing",
-    description: "Built complete outbound sales pipeline utilizing LinkedIn automation and target profile mapping, closing $15k+ in accounts.",
-    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=800",
-    tags: ["Prospecting", "LinkedIn Sales", "Client Relations"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "BrightNova Launch Campaign",
-    category: "marketing",
-    description: "Orchestrated launch strategy and paid acquisition funnels for BrightNova online portal, resulting in 500+ student signups in 2 weeks.",
-    image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800",
-    tags: ["Paid Ads", "CRO", "Funnel Automation"],
-    liveLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "KRIT Consultancy",
-    category: "development",
-    description: "Developed a modern, responsive corporate website for KRIT Consultancy, showcasing AI, Cloud, Data Analytics, Robotics & IoT solutions with an intuitive user experience and optimized performance.",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
-    tags: ["React", "Tailwind CSS", "UI/UX", "SEO Optimization"],
-    liveLink: "https://kritconsultancy.com",
+    categories: ["development"],
+    description: "Designed and developed a premium restaurant website featuring an elegant user interface, interactive menu, online reservation system, gallery, promotional events, and responsive layouts across all devices.",
+    image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=800",
+    tags: ["HTML5", "CSS3", "JavaScript", "React.js", "Tailwind CSS"],
+    liveLink: "https://lumiere-resturent.vercel.app",
     githubLink: "#",
   }
 ]
@@ -131,22 +124,16 @@ const projects = [
 export default function Projects() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const [activeTab, setActiveTab] = useState("all")
   const [isExpanded, setIsExpanded] = useState(false)
 
-  const filteredProjects = activeTab === "all" 
-    ? projects 
-    : projects.filter(p => p.category === activeTab)
-
   const displayProjects = [
-    ...filteredProjects,
+    ...projects,
     {
-      title: "More Projects Coming Soon",
-      category: activeTab,
+      title: "More Systems Coming Soon",
       isPlaceholder: true,
-      description: "Several technical platforms, automated growth pipelines, and client SaaS solutions are currently in active development or launching phases. Updates and case studies will be posted regularly.",
+      description: "Several technical platforms, automated data pipelines, and machine learning solutions are currently in active development. Architecture diagrams and case studies will be posted regularly.",
       image: "",
-      tags: ["Future Launch", "Active Dev", "Case Studies", "SaaS Systems"],
+      tags: ["Data Pipelines", "Active Dev", "AI Analytics", "Cloud Systems"],
       liveLink: "#",
       githubLink: "#",
     }
@@ -154,12 +141,7 @@ export default function Projects() {
 
   const visibleProjects = isExpanded 
     ? displayProjects 
-    : displayProjects.slice(0, 3)
-
-  const handleTabChange = (tab) => {
-    setActiveTab(tab)
-    setIsExpanded(false)
-  }
+    : displayProjects.slice(0, 6)
 
   return (
     <section id="projects" className="py-24 md:py-32 relative bg-white text-[#0F172A] border-y border-slate-100">
@@ -170,63 +152,28 @@ export default function Projects() {
 
       <div className="container mx-auto px-6">
         {/* Header Section */}
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+        <div className="max-w-2xl mb-16">
           <motion.div
             ref={ref}
             initial={{ opacity: 0, x: -30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
-            className="max-w-2xl"
           >
             <div className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50/50 px-4 py-2 text-sm font-semibold text-[#4F73D9] backdrop-blur-md shadow-sm mb-6">
               <Sparkles className="h-4 w-4 text-[#4F73D9]" />
               Selected Works
             </div>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 font-display mb-4">
-              Featured Projects & Services
+              Featured Projects & Systems
             </h2>
             <p className="text-lg text-slate-500 font-medium">
-              Explore a gallery of products and marketing campaigns executed for businesses and platforms.
+              Explore a curated portfolio of software platforms, cloud applications, and data analytics architectures.
             </p>
           </motion.div>
-
-          {/* Filtering Tabs */}
-          <div className="flex flex-wrap gap-2 p-1.5 rounded-2xl bg-slate-100 border border-slate-200/50">
-            <button
-              onClick={() => handleTabChange("all")}
-              className={`px-5 py-2 text-xs xs:text-sm font-semibold rounded-xl transition-all duration-300 ${
-                activeTab === "all"
-                  ? "bg-[#4F73D9] text-white shadow-sm"
-                  : "text-slate-650 hover:text-slate-900 hover:bg-black/[0.03]"
-              }`}
-            >
-              All Works
-            </button>
-            <button
-              onClick={() => handleTabChange("development")}
-              className={`px-5 py-2 text-xs xs:text-sm font-semibold rounded-xl transition-all duration-300 ${
-                activeTab === "development"
-                  ? "bg-[#4F73D9] text-white shadow-sm"
-                  : "text-slate-650 hover:text-slate-900 hover:bg-black/[0.03]"
-              }`}
-            >
-              Software Dev
-            </button>
-            <button
-              onClick={() => handleTabChange("marketing")}
-              className={`px-5 py-2 text-xs xs:text-sm font-semibold rounded-xl transition-all duration-300 ${
-                activeTab === "marketing"
-                  ? "bg-[#4F73D9] text-white shadow-sm"
-                  : "text-slate-650 hover:text-slate-900 hover:bg-black/[0.03]"
-              }`}
-            >
-              Marketing & Growth
-            </button>
-          </div>
         </div>
 
         {/* Projects Grid */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          <AnimatePresence mode="wait">
+          <AnimatePresence>
             {visibleProjects.map((project) => (
               <motion.div
                 key={project.title}
@@ -312,9 +259,7 @@ export default function Projects() {
                             </a>
                           </Button>
                         ) : (
-                          project.category === "development" && (
-                            <span className="text-[11px] font-bold text-slate-400 ml-auto">Codebase Private</span>
-                          )
+                          <span className="text-[11px] font-bold text-slate-400 ml-auto">Codebase Private</span>
                         )}
                       </div>
                     </div>
@@ -326,7 +271,7 @@ export default function Projects() {
         </div>
 
         {/* Load More Button */}
-        {displayProjects.length > 3 && (
+        {displayProjects.length > 6 && (
           <div className="flex justify-center mt-16">
             <Button
               onClick={() => setIsExpanded(!isExpanded)}

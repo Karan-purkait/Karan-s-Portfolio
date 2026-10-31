@@ -97,10 +97,10 @@ export default function Hero() {
 
             <motion.div variants={itemVariants} className="space-y-4">
               <h1 className="font-display text-4xl xs:text-5xl leading-[1.1] text-white md:text-6xl lg:text-7xl font-extrabold tracking-tight">
-                Accelerating Business <span className="text-[#D4F700] italic font-serif">Growth</span> through Marketing & Tech.
+                Engineering Systems & Unlocking <span className="text-[#D4F700] italic font-serif">Insights</span> through Tech & Data.
               </h1>
               <p className="max-w-xl text-lg md:text-xl leading-relaxed text-blue-100 font-medium">
-                I'm <span className="text-white font-bold">Karan Purkait</span>, a dual-engine catalyst working as a <span className="text-[#D4F700] font-bold">Business Development Associate</span>, <span className="text-[#D4F700] font-bold">Marketing Lead</span>, and <span className="text-[#D4F700] font-bold">Developer</span>. I bridge the gap between engineering systems and revenue growth.
+                I'm <span className="text-white font-bold">Karan Purkait</span>, a passionate <span className="text-[#D4F700] font-bold">Software Developer</span> and <span className="text-[#D4F700] font-bold">Data Analyst</span>. I build scalable full-stack web platforms, design automated data pipelines, and extract actionable insights to solve complex real-world problems.
               </p>
             </motion.div>
 

@@ -106,7 +106,7 @@ export default function Contact() {
             className="w-16 h-1 bg-[#D4F700] mx-auto mb-6 rounded-full"
           />
           <motion.p variants={fadeIn} className="text-blue-100 font-medium max-w-xl mx-auto">
-            Ready to scale your product or build robust growth frameworks? Contact me below.
+            Ready to build high-performance software or drive decisions through data analytics? Contact me below.
           </motion.p>
         </motion.div>
 
@@ -120,7 +120,7 @@ export default function Contact() {
           >
             <h3 className="text-2xl font-bold text-white">Discuss Your Projects</h3>
             <p className="text-blue-100 text-base leading-relaxed">
-              I'm open to full-time technical growth roles, consulting contracts, and custom software integrations. Send an inquiry, and let's structure the pipeline.
+              I'm open to full-time roles in Software Development and Data Analytics, technical consulting, and scalable web integrations. Send an inquiry, and let's collaborate.
             </p>
 
             <div className="space-y-6 pt-2">
@@ -150,7 +150,9 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-white text-sm">Email</h4>
-                  <p className="text-blue-100 text-sm font-semibold">purkaitkaran2003@gmail.com</p>
+                  <a href="mailto:karanpurkait06@gmail.com" className="text-blue-100 text-sm font-semibold hover:text-[#D4F700] transition-colors">
+                    karanpurkait06@gmail.com
+                  </a>
                 </div>
               </motion.div>
 

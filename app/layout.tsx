@@ -14,8 +14,8 @@ const plusJakarta = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Karan Purkait | Full-Stack Developer",
-  description: "Portfolio of Karan Purkait - Full-Stack Developer and Software Engineer.",
+  title: "Karan Purkait | Software Developer & Data Analyst",
+  description: "Portfolio of Karan Purkait - Software Developer and Data Analyst specializing in full-stack web platforms, data analytics, and intelligent systems.",
 }
 
 export default function RootLayout({

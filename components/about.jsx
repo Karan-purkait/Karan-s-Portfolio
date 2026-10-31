@@ -3,7 +3,7 @@
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
-import { Sparkles, Code, Users, Award, BookOpen } from "lucide-react"
+import { Sparkles, Code, BarChart3, Award, BookOpen } from "lucide-react"
 import Image from "next/image"
 import SpotlightCard from "@/components/spotlight-card"
 
@@ -41,24 +41,24 @@ export default function About() {
       color: "rgba(79, 115, 217, 0.04)" 
     },
     { 
-      icon: <Users className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
+      icon: <BarChart3 className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
       value: "20+", 
-      label: "Clients Acquired", 
-      desc: "BD pipelines and campaigns.",
+      label: "Pipelines & Dashboards", 
+      desc: "BI reports, ETL & analytics.",
       color: "rgba(79, 115, 217, 0.04)" 
     },
     { 
       icon: <Award className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
       value: "25+", 
       label: "Skills Mastered", 
-      desc: "Tech and growth capabilities.",
+      desc: "Tech and data capabilities.",
       color: "rgba(79, 115, 217, 0.04)" 
     },
     { 
       icon: <BookOpen className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
       value: "1+", 
       label: "Year Exp", 
-      desc: "In full-stack dev and business.",
+      desc: "In software engineering & data.",
       color: "rgba(79, 115, 217, 0.04)" 
     },
   ]
@@ -123,13 +123,13 @@ export default function About() {
                 The Mindset
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 font-display leading-tight">
-                Bridging Business <span className="text-[#4F73D9]">Strategy</span> with Technical Execution.
+                Bridging Software <span className="text-[#4F73D9]">Engineering</span> with Data Intelligence.
               </h2>
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
-                I help startups and businesses scale. As a developer, I understand the building blocks of technology. As a Business Development Associate and Marketing Lead, I know how to sell it, scale it, and establish strong market-fit.
+                I help organizations innovate and scale. As a software developer, I craft clean codebases, responsive web applications, and resilient backends. As a data analyst, I uncover trends, structure relational databases, and build dashboards that empower strategic decisions.
               </p>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Whether deploying code structures or running marketing campaigns, I strive for high performance and concrete results. I turn technical platforms into active revenue channels.
+                Whether deploying cloud architectures or optimizing SQL queries, I focus on precision, scalability, and measurable outcomes. I transform technical systems and raw figures into actionable solutions.
               </p>
             </div>
 

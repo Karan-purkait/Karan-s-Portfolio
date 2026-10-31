@@ -8,35 +8,24 @@ import SpotlightCard from "@/components/spotlight-card"
 const experiences = [
   {
     type: "work",
-    title: "AI Software Developer",
-    company: "Accenditore Software Private Limited",
-    location: "Kolkata, India (On-site)",
-    date: "July 2026 - Present",
-    description: "Design and develop production-ready AI applications integrating LLMs with full-stack systems. Build Retrieval-Augmented Generation (RAG) pipelines, intelligent agents, and multi-agent workflows using LangChain.",
-    skills: ["Gen AI", "RAG", "LangChain", "LLMs", "Python", "TypeScript", "Node.js"],
-    icon: <Sparkles className="h-5 w-5 text-[#D4F700]" />,
-    color: "rgba(255, 255, 255, 0.05)"
-  },
-  {
-    type: "work",
-    title: "Software Developer & Consultant",
-    company: "Banerjee Electronics and Consultancy",
+    title: "Software Developer & Technical Consultant",
+    company: "BECS (Banerjee Electronics and Consultancy Services)",
     location: "Kolkata, IN",
-    date: "Dec 2025 - July 2026",
-    description: "Architecting web platforms, handling backend solutions, and leading technical client consultancy. Managing and executing delivery pipelines.",
-    skills: ["Next.js", "Node.js", "System Architecture", "Client Relations"],
+    date: "Dec 2025 - Present",
+    description: "Architecting web platforms, data-driven systems, and backend solutions while leading technical client consultancy. Managing and executing delivery pipelines across enterprise and client engagements.",
+    skills: ["Next.js", "Node.js", "System Architecture", "Data Analytics", "SQL / APIs", "Client Consultancy"],
     icon: <Briefcase className="h-5 w-5 text-[#D4F700]" />,
     color: "rgba(255, 255, 255, 0.05)"
   },
   {
     type: "work",
-    title: "Frontend Developer",
-    company: "Shadow Fox",
-    location: "Remote",
-    date: "2025 - 2026",
-    description: "Built polished landing pages, optimized dashboard telemetry components, and implemented micro-interactions for dynamic user retention.",
-    skills: ["React", "Framer Motion", "UI Tuning", "Tailwind CSS"],
-    icon: <Layers className="h-5 w-5 text-[#D4F700]" />,
+    title: "AI Software Developer",
+    company: "Accenditore Software Private Limited",
+    location: "Kolkata, India (On-site)",
+    date: "July 2026 - Sep 2026",
+    description: "Designed and developed production-ready AI applications integrating LLMs with full-stack systems. Built Retrieval-Augmented Generation (RAG) pipelines, intelligent agents, and multi-agent workflows using LangChain.",
+    skills: ["Gen AI", "RAG", "LangChain", "LLMs", "Python", "TypeScript", "Node.js"],
+    icon: <Sparkles className="h-5 w-5 text-[#D4F700]" />,
     color: "rgba(255, 255, 255, 0.05)"
   },
   {
@@ -44,10 +33,21 @@ const experiences = [
     title: "Web Developer",
     company: "Apexplannet Pvt. Ltd.",
     location: "Hybrid",
-    date: "2024 - 2025",
-    description: "Developed and structured cross-platform websites, worked on API services integration, and refined codebases for optimal SEO and client audits.",
-    skills: ["JavaScript", "APIs Integration", "SEO Basics", "Web Performance"],
+    date: "Dec 2025 - Jan 2026",
+    description: "Developed and structured cross-platform websites, worked on API services integration, and refined codebases for optimal performance and analytics audits.",
+    skills: ["JavaScript", "APIs Integration", "Web Performance", "Data Structures"],
     icon: <Cpu className="h-5 w-5 text-[#D4F700]" />,
+    color: "rgba(255, 255, 255, 0.05)"
+  },
+  {
+    type: "work",
+    title: "Frontend Developer",
+    company: "Shadow Fox",
+    location: "Remote",
+    date: "Aug 2025 - Sep 2025",
+    description: "Built polished user interfaces, optimized dashboard telemetry components, and implemented micro-interactions for dynamic user retention.",
+    skills: ["React", "Framer Motion", "UI Tuning", "Tailwind CSS"],
+    icon: <Layers className="h-5 w-5 text-[#D4F700]" />,
     color: "rgba(255, 255, 255, 0.05)"
   },
   {
@@ -99,7 +99,7 @@ export default function Experience() {
             Professional Journey
           </h2>
           <p className="text-lg text-blue-100 font-medium">
-            Chronological log of academic studies, web development experience, and technical leadership.
+            Chronological log of academic studies, software engineering experience, and data-driven technical consulting.
           </p>
         </div>
 
