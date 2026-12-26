@@ -10,6 +10,8 @@ import Skills from "@/components/skills"
 import Projects from "@/components/projects"
 import Experience from "@/components/experience"
 import Reviews from "@/components/reviews"
+import Gallery from "@/components/gallery"
+import Services from "@/components/services"
 import Contact from "@/components/contact"
 import Footer from "@/components/footer"
 import AnimatedBackground from "@/components/animated-background"
@@ -54,6 +56,8 @@ export default function Home() {
             <Projects />
             <Experience />
             <Reviews />
+            <Gallery />
+            <Services />
             <Contact />
           </div>
         </main>

@@ -77,15 +77,15 @@ export default function Experience() {
   })
 
   return (
-    <section id="experience" className="py-24 md:py-32 relative overflow-hidden bg-[#4F73D9] text-white border-y border-white/10" ref={containerRef}>
+    <section id="experience" className="py-16 md:py-32 relative overflow-hidden bg-[#4F73D9] text-white border-y border-white/10" ref={containerRef}>
       {/* Decorative Blob */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute top-1/4 right-0 w-[400px] h-[400px] bg-white/[0.02] rounded-full blur-[100px]" />
         <div className="absolute bottom-1/4 left-0 w-[400px] h-[400px] bg-white/[0.02] rounded-full blur-[100px]" />
       </div>
 
-      <div className="container mx-auto px-6">
-        <div className="max-w-3xl mb-20">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="max-w-3xl mb-12 md:mb-20">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -112,7 +112,7 @@ export default function Experience() {
             />
           </div>
 
-          <div className="space-y-16">
+          <div className="space-y-10 md:space-y-16">
             {experiences.map((exp, index) => (
               <ExperienceItem key={index} exp={exp} index={index} />
             ))}
@@ -151,22 +151,22 @@ function ExperienceItem({ exp, index }) {
       </div>
 
       {/* Card Side */}
-      <div className={`w-full md:w-1/2 pl-12 ${index % 2 === 0 ? "md:pl-0 md:pr-12" : "md:pl-12 md:pr-0"}`}>
+      <div className={`w-full md:w-1/2 pl-10 sm:pl-12 ${index % 2 === 0 ? "md:pl-0 md:pr-12" : "md:pl-12 md:pr-0"}`}>
         <SpotlightCard className="rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 transition-all duration-300 shadow-lg backdrop-blur-sm" spotlightColor={exp.color}>
-          <div className="p-6 relative">
+          <div className="p-4 sm:p-6 relative">
             {/* Header */}
-            <div className="flex justify-between items-start gap-4 mb-4">
+            <div className="flex justify-between items-start gap-3 sm:gap-4 mb-4">
               <div className="space-y-1">
                 <div className="flex items-center gap-1 text-[#D4F700] text-xs font-bold uppercase tracking-wider">
-                  <MapPin className="h-3 w-3" />
+                  <MapPin className="h-3 w-3 flex-shrink-0" />
                   {exp.location}
                 </div>
-                <h3 className="text-xl font-bold text-white">
+                <h3 className="text-lg sm:text-xl font-bold text-white">
                   {exp.title}
                 </h3>
-                <p className="text-sm text-blue-150 font-semibold">{exp.company}</p>
+                <p className="text-xs sm:text-sm text-blue-100 font-semibold">{exp.company}</p>
               </div>
-              <div className="h-10 w-10 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shadow-sm">
+              <div className="h-10 w-10 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shadow-sm flex-shrink-0">
                 {exp.icon}
               </div>
             </div>

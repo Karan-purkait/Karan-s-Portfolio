@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Link from "next/link"
-import { ArrowUp, Heart } from "lucide-react"
+import { ArrowUp, Heart, Github, Linkedin, Mail } from "lucide-react"
 
 export default function Footer() {
   const scrollToTop = (e) => {
@@ -42,7 +42,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div className="flex flex-wrap justify-center gap-6">
-            {["home", "about", "skills", "projects", "experience", "reviews", "contact"].map((item) => (
+            {["home", "about", "skills", "projects", "experience", "reviews", "gallery", "contact"].map((item) => (
               <Link
                 key={item}
                 href={`#${item}`}
@@ -54,11 +54,36 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* Back to Top */}
-          <div className="flex items-center gap-4">
+          {/* Socials & Back to Top */}
+          <div className="flex items-center gap-2.5">
+            <a
+              href="https://github.com/Karan-purkait"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-[#4F73D9] hover:border-[#4F73D9]/40 transition-all shadow-sm"
+            >
+              <Github className="h-4 w-4" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/karan-purkait"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-[#4F73D9] hover:border-[#4F73D9]/40 transition-all shadow-sm"
+            >
+              <Linkedin className="h-4 w-4" />
+            </a>
+            <a
+              href="mailto:karanpurkait06@gmail.com"
+              aria-label="Email"
+              className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-600 hover:text-[#4F73D9] hover:border-[#4F73D9]/40 transition-all shadow-sm"
+            >
+              <Mail className="h-4 w-4" />
+            </a>
             <button
               onClick={scrollToTop}
-              className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-700 hover:text-[#4F73D9] hover:bg-slate-100 transition-all shadow-sm"
+              className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-700 hover:text-[#4F73D9] hover:bg-slate-100 transition-all shadow-sm cursor-pointer"
               title="Back to Top"
               aria-label="Back to Top"
             >

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F73D9" />
+      <stop offset="100%" stop-color="#2B48A8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" />
+  <!-- Geometric K -->
+  <path d="M19 16V48M19 33L36 16M26 27L39 48" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Electric Lime Data Spark / Node -->
+  <circle cx="46" cy="18" r="5.5" fill="#D4F700" />
+  <circle cx="46" cy="18" r="8.5" stroke="#D4F700" stroke-opacity="0.35" stroke-width="2" />
+</svg>

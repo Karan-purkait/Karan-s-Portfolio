@@ -2,7 +2,7 @@
 
 import { motion, useInView } from "framer-motion"
 import { useRef, useState } from "react"
-import { Mail, Phone, MapPin, Send, Linkedin, Github, X } from "lucide-react"
+import { Mail, Phone, MapPin, Send, Linkedin, Github, Copy, Check } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -22,6 +22,14 @@ export default function Contact() {
     type: 'idle', // 'idle', 'loading', 'success', 'error'
     message: null,
   });
+
+  const [copiedEmail, setCopiedEmail] = useState(false)
+
+  const handleCopyEmail = () => {
+    navigator.clipboard.writeText("karanpurkait06@gmail.com")
+    setCopiedEmail(true)
+    setTimeout(() => setCopiedEmail(false), 2000)
+  }
 
   const handleChange = (e) => {
     setFormState({
@@ -84,19 +92,19 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-24 md:py-32 relative bg-[#4F73D9] text-white border-t border-white/10">
+    <section id="contact" className="py-16 md:py-32 relative bg-[#4F73D9] text-white border-t border-white/10">
       {/* Background Decor */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute bottom-1/4 left-1/4 w-[500px] h-[500px] bg-white/[0.02] rounded-full blur-[120px]" />
       </div>
 
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-4 sm:px-6">
         <motion.div
           ref={ref}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
           transition={{ staggerChildren: 0.1 }}
-          className="text-center mb-20"
+          className="text-center mb-12 md:mb-20"
         >
           <motion.h2 variants={fadeIn} className="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-4 text-white font-display">
             Let's Collaborate
@@ -110,7 +118,7 @@ export default function Contact() {
           </motion.p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-16 items-start">
+        <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-start">
           {/* Info Card Panel */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -150,9 +158,29 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-white text-sm">Email</h4>
-                  <a href="mailto:karanpurkait06@gmail.com" className="text-blue-100 text-sm font-semibold hover:text-[#D4F700] transition-colors">
-                    karanpurkait06@gmail.com
-                  </a>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <a href="mailto:karanpurkait06@gmail.com" className="text-blue-100 text-sm font-semibold hover:text-[#D4F700] transition-colors break-all">
+                      karanpurkait06@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyEmail}
+                      aria-label="Copy email address"
+                      className="inline-flex items-center gap-1 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 px-2 py-1 text-[10px] font-bold text-white transition-colors cursor-pointer"
+                    >
+                      {copiedEmail ? (
+                        <>
+                          <Check className="h-3 w-3 text-[#D4F700]" />
+                          Copied
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3 w-3" />
+                          Copy
+                        </>
+                      )}
+                    </button>
+                  </div>
                 </div>
               </motion.div>
 
@@ -204,7 +232,7 @@ export default function Contact() {
             initial={{ opacity: 0, x: 30 }}
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="bg-white/5 border border-white/10 p-8 rounded-2xl shadow-lg backdrop-blur-sm"
+            className="bg-white/5 border border-white/10 p-5 sm:p-8 rounded-2xl shadow-lg backdrop-blur-sm"
           >
             <form onSubmit={handleSubmit} className="space-y-5">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
