@@ -72,7 +72,7 @@ export default function Hero() {
   }
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-14 sm:pt-32 sm:pb-20 md:pt-40 md:pb-32 overflow-hidden bg-[#4F73D9] text-white">
+    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-14 sm:pt-28 sm:pb-20 md:pt-32 md:pb-24 overflow-hidden bg-[#4F73D9] text-white">
       {/* Decorative Blob */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute left-[5%] top-[15%] h-[350px] w-[350px] rounded-full bg-white/[0.04] blur-[100px] animate-pulse" />
@@ -80,13 +80,13 @@ export default function Hero() {
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 w-full">
-        <div className="grid items-center gap-10 lg:gap-16 lg:grid-cols-2">
+        <div className="grid items-center gap-10 lg:gap-12 lg:grid-cols-12">
           {/* Text Content */}
           <motion.div
             variants={containerVariants}
             initial="hidden"
             animate="visible"
-            className="flex flex-col gap-6 sm:gap-8 text-left min-w-0 w-full"
+            className="lg:col-span-7 flex flex-col gap-5 sm:gap-6 items-start text-left min-w-0 w-full"
           >
             <motion.div variants={itemVariants}>
               <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-semibold text-[#D4F700] backdrop-blur-md shadow-sm">
@@ -96,7 +96,7 @@ export default function Hero() {
             </motion.div>
 
             <motion.div variants={itemVariants} className="space-y-3 sm:space-y-4">
-              <h1 className="font-display text-3xl sm:text-5xl leading-[1.12] text-white md:text-6xl lg:text-7xl font-extrabold tracking-tight break-words">
+              <h1 className="font-display text-[28px] sm:text-5xl leading-[1.14] text-white lg:text-[56px] xl:text-[64px] font-extrabold tracking-tight break-words max-w-2xl">
                 Engineering Systems & Unlocking <span className="text-[#D4F700] italic font-serif">Insights</span> through Tech & Data.
               </h1>
               <p className="max-w-xl text-sm sm:text-lg md:text-xl leading-relaxed text-blue-100 font-medium">
@@ -166,7 +166,7 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-            className="relative flex flex-col items-center justify-center p-0 sm:p-6 md:p-8 min-w-0 w-full"
+            className="lg:col-span-5 relative flex flex-col items-center justify-center lg:justify-end p-0 sm:p-4 md:p-6 min-w-0 w-full"
             style={{ perspective: "2000px" }}
           >
             <motion.div
@@ -196,7 +196,7 @@ export default function Hero() {
                 {/* Rotating Neon Ring */}
                 <div className="absolute -inset-1 rounded-full bg-gradient-to-r from-[#4F73D9] via-[#D4F700] to-[#4F73D9] opacity-80 blur-[1.5px] animate-[spin_8s_linear_infinite]" />
 
-                <div className="relative h-64 w-64 xs:h-80 xs:w-80 sm:h-96 sm:w-96 md:h-[450px] md:w-[450px] rounded-full overflow-hidden border-4 border-white/30 shadow-[0_30px_100px_rgba(0,0,0,0.3)] bg-slate-950">
+                <div className="relative h-56 w-56 sm:h-72 sm:w-72 md:h-80 md:w-80 lg:h-[420px] lg:w-[420px] xl:h-[440px] xl:w-[440px] rounded-full overflow-hidden border-4 border-white/30 shadow-[0_30px_100px_rgba(0,0,0,0.3)] bg-slate-950">
                   <Image
                     src="/mypic.jpeg"
                     alt="Karan Purkait - Software Developer & Data Analyst"

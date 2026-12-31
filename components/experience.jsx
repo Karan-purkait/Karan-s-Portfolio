@@ -19,17 +19,6 @@ const experiences = [
   },
   {
     type: "work",
-    title: "AI Software Developer",
-    company: "Accenditore Software Private Limited",
-    location: "Kolkata, India (On-site)",
-    date: "July 2026 - Sep 2026",
-    description: "Designed and developed production-ready AI applications integrating LLMs with full-stack systems. Built Retrieval-Augmented Generation (RAG) pipelines, intelligent agents, and multi-agent workflows using LangChain.",
-    skills: ["Gen AI", "RAG", "LangChain", "LLMs", "Python", "TypeScript", "Node.js"],
-    icon: <Sparkles className="h-5 w-5 text-[#D4F700]" />,
-    color: "rgba(255, 255, 255, 0.05)"
-  },
-  {
-    type: "work",
     title: "Web Developer",
     company: "Apexplannet Pvt. Ltd.",
     location: "Hybrid",

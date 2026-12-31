@@ -1,19 +1,41 @@
 "use client"
 
 import { useEffect, useRef } from "react"
-import { useTheme } from "@/components/theme-context"
 
 export default function AnimatedBackground() {
   const canvasRef = useRef(null)
-  const { theme } = useTheme()
 
   useEffect(() => {
+    if (typeof window === "undefined") return
+    // Skip heavy canvas animation on touch devices or reduced-motion preference
+    if (
+      window.matchMedia("(pointer: coarse)").matches ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return
+    }
+
     const canvas = canvasRef.current
+    if (!canvas) return
     const ctx = canvas.getContext("2d")
+    if (!ctx) return
+
     let animationFrameId
     let particles = []
-    const mousePosition = { x: null, y: null }
-    let hue = 0
+
+    const initParticles = () => {
+      particles = []
+      const count = Math.min(Math.floor((canvas.width * canvas.height) / 38000), 36)
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          radius: Math.random() * 1.5 + 0.8,
+          speedX: (Math.random() - 0.5) * 0.35,
+          speedY: (Math.random() - 0.5) * 0.35,
+        })
+      }
+    }
 
     const resizeCanvas = () => {
       canvas.width = window.innerWidth
@@ -21,121 +43,62 @@ export default function AnimatedBackground() {
       initParticles()
     }
 
-    const initParticles = () => {
-      particles = []
-      const numberOfParticles = Math.min(Math.floor((canvas.width * canvas.height) / 9000), 150)
-
-      for (let i = 0; i < numberOfParticles; i++) {
-        particles.push({
-          x: Math.random() * canvas.width,
-          y: Math.random() * canvas.height,
-          radius: Math.random() * 2 + 1,
-          color: getParticleColor(Math.random() * 360),
-          speedX: Math.random() * 0.5 - 0.25,
-          speedY: Math.random() * 0.5 - 0.25,
-          opacity: Math.random() * 0.5 + 0.5,
-        })
-      }
-    }
-
-    const getParticleColor = (hue) => {
-      const baseColor = `hsla(${hue}, 60%, 70%, 0.12)`
-      return baseColor
-    }
-
     const drawParticles = () => {
+      if (document.hidden) {
+        animationFrameId = requestAnimationFrame(drawParticles)
+        return
+      }
+
       ctx.clearRect(0, 0, canvas.width, canvas.height)
-      hue = (hue + 0.1) % 360
+      ctx.fillStyle = "rgba(79, 115, 217, 0.14)"
 
-      particles.forEach((particle, i) => {
-        // Update position
-        particle.x += particle.speedX
-        particle.y += particle.speedY
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i]
+        p.x += p.speedX
+        p.y += p.speedY
 
-        // Bounce off edges
-        if (particle.x < 0 || particle.x > canvas.width) {
-          particle.speedX = -particle.speedX
-        }
-        if (particle.y < 0 || particle.y > canvas.height) {
-          particle.speedY = -particle.speedY
-        }
+        if (p.x < 0 || p.x > canvas.width) p.speedX = -p.speedX
+        if (p.y < 0 || p.y > canvas.height) p.speedY = -p.speedY
 
-        // Mouse interaction
-        if (mousePosition.x !== null && mousePosition.y !== null) {
-          const dx = mousePosition.x - particle.x
-          const dy = mousePosition.y - particle.y
-          const distance = Math.sqrt(dx * dx + dy * dy)
-          const maxDistance = 150
-
-          if (distance < maxDistance) {
-            const force = (maxDistance - distance) / maxDistance
-            const angle = Math.atan2(dy, dx)
-            particle.speedX -= Math.cos(angle) * force * 0.02
-            particle.speedY -= Math.sin(angle) * force * 0.02
-          }
-        }
-
-        // Draw particle
         ctx.beginPath()
-        ctx.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2)
-        ctx.fillStyle = particle.color
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2)
         ctx.fill()
 
-        // Draw connections
-        particles.forEach((otherParticle, j) => {
-          if (i !== j) {
-            const dx = particle.x - otherParticle.x
-            const dy = particle.y - otherParticle.y
-            const distance = Math.sqrt(dx * dx + dy * dy)
-            const maxDistance = 150
-
-            if (distance < maxDistance) {
-              ctx.beginPath()
-              const gradient = ctx.createLinearGradient(particle.x, particle.y, otherParticle.x, otherParticle.y)
-
-              const startColor = `hsla(${(hue + i) % 360}, 60%, 70%, ${0.05 * (1 - distance / maxDistance)})`
-              const endColor = `hsla(${(hue + j) % 360}, 60%, 70%, ${0.05 * (1 - distance / maxDistance)})`
-
-              gradient.addColorStop(0, startColor)
-              gradient.addColorStop(1, endColor)
-
-              ctx.strokeStyle = gradient
-              ctx.lineWidth = 0.5
-              ctx.moveTo(particle.x, particle.y)
-              ctx.lineTo(otherParticle.x, otherParticle.y)
-              ctx.stroke()
-            }
+        for (let j = i + 1; j < particles.length; j++) {
+          const other = particles[j]
+          const dx = p.x - other.x
+          const dy = p.y - other.y
+          const distSq = dx * dx + dy * dy
+          if (distSq < 16900) {
+            const alpha = 0.06 * (1 - distSq / 16900)
+            ctx.beginPath()
+            ctx.strokeStyle = `rgba(79, 115, 217, ${alpha})`
+            ctx.lineWidth = 0.6
+            ctx.moveTo(p.x, p.y)
+            ctx.lineTo(other.x, other.y)
+            ctx.stroke()
           }
-        })
-      })
+        }
+      }
 
       animationFrameId = requestAnimationFrame(drawParticles)
     }
 
-    const handleMouseMove = (e) => {
-      mousePosition.x = e.clientX
-      mousePosition.y = e.clientY
-    }
-
-    const handleMouseLeave = () => {
-      mousePosition.x = null
-      mousePosition.y = null
-    }
-
     resizeCanvas()
-    window.addEventListener("resize", resizeCanvas)
-    window.addEventListener("mousemove", handleMouseMove)
-    window.addEventListener("mouseleave", handleMouseLeave)
     drawParticles()
 
+    window.addEventListener("resize", resizeCanvas, { passive: true })
     return () => {
-      window.removeEventListener("resize", resizeCanvas)
-      window.removeEventListener("mousemove", handleMouseMove)
-      window.removeEventListener("mouseleave", handleMouseLeave)
       cancelAnimationFrame(animationFrameId)
+      window.removeEventListener("resize", resizeCanvas)
     }
-  }, [theme])
+  }, [])
 
-  return <canvas ref={canvasRef} className="absolute inset-0 -z-10" style={{ pointerEvents: "none" }} />
+  return (
+    <canvas
+      ref={canvasRef}
+      className="fixed inset-0 -z-10 pointer-events-none opacity-60 hidden md:block"
+      aria-hidden="true"
+    />
+  )
 }
-

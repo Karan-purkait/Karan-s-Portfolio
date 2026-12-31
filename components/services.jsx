@@ -174,9 +174,8 @@ export default function Services() {
                   type="button"
                   onClick={() => mobileApi?.scrollTo(idx)}
                   aria-label={`Go to service ${idx + 1}`}
-                  className={`h-2 rounded-full transition-all ${
-                    idx + 1 === mobileCurrent ? "w-6 bg-[#4F73D9]" : "w-2 bg-slate-200"
-                  }`}
+                  className={`h-2 rounded-full transition-all ${idx + 1 === mobileCurrent ? "w-6 bg-[#4F73D9]" : "w-2 bg-slate-200"
+                    }`}
                 />
               ))}
             </div>

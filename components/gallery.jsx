@@ -8,19 +8,19 @@ import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carouse
 
 const galleryItems = [
   {
+    src: "/gallery/community-lead-team.jpg",
+    title: "Community Lead Team",
+    subtitle: "Leading technical community initiatives, orientations, and developer events",
+    category: "mentorship",
+    tag: "Community Lead",
+    objectPos: "object-center",
+  },
+  {
     src: "/gallery/apertre-admin.jpg",
     title: "Top Project Admin · Apertre 2.0",
     subtitle: "Resourcio Community Open Source Program",
     category: "mentorship",
     tag: "Open Source Leadership",
-    objectPos: "object-center",
-  },
-  {
-    src: "/gallery/apertre-swag.jpg",
-    title: "Mentor Appreciation & Swag Kit",
-    subtitle: "\"Mentor of magic — you powered every PR!!\" · Team Apertre 2.0",
-    category: "mentorship",
-    tag: "Mentorship",
     objectPos: "object-center",
   },
   {
@@ -40,12 +40,12 @@ const galleryItems = [
     objectPos: "object-top",
   },
   {
-    src: "/gallery/bandwan-session.jpg",
-    title: "Live Seminar Session",
-    subtitle: "Full-house engineering & internship awareness workshop",
-    category: "speaking",
-    tag: "Workshop",
-    objectPos: "object-top",
+    src: "/gallery/apertre-swag.jpg",
+    title: "Mentor Appreciation & Swag Kit",
+    subtitle: "\"Mentor of magic — you powered every PR!!\" · Team Apertre 2.0",
+    category: "mentorship",
+    tag: "Mentorship",
+    objectPos: "object-center",
   },
   {
     src: "/gallery/bandwan-faculty.jpg",

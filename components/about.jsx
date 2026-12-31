@@ -34,33 +34,33 @@ export default function About() {
   }
 
   const metrics = [
-    { 
-      icon: <Code className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
-      value: "15+", 
-      label: "Projects Built", 
+    {
+      icon: <Code className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />,
+      value: "15+",
+      label: "Projects Built",
       desc: "Web apps, tools, and platforms.",
-      color: "rgba(79, 115, 217, 0.04)" 
+      color: "rgba(79, 115, 217, 0.04)"
     },
-    { 
-      icon: <BarChart3 className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
-      value: "20+", 
-      label: "Pipelines & Dashboards", 
+    {
+      icon: <BarChart3 className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />,
+      value: "20+",
+      label: "Pipelines & Dashboards",
       desc: "BI reports, ETL & analytics.",
-      color: "rgba(79, 115, 217, 0.04)" 
+      color: "rgba(79, 115, 217, 0.04)"
     },
-    { 
-      icon: <Award className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
-      value: "25+", 
-      label: "Skills Mastered", 
+    {
+      icon: <Award className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />,
+      value: "25+",
+      label: "Skills Mastered",
       desc: "Tech and data capabilities.",
-      color: "rgba(79, 115, 217, 0.04)" 
+      color: "rgba(79, 115, 217, 0.04)"
     },
-    { 
-      icon: <BookOpen className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />, 
-      value: "1+", 
-      label: "Year Exp", 
+    {
+      icon: <BookOpen className="h-4 w-4 sm:h-5 sm:w-5 text-[#4F73D9]" />,
+      value: "1+",
+      label: "Year Exp",
       desc: "In software engineering & data.",
-      color: "rgba(79, 115, 217, 0.04)" 
+      color: "rgba(79, 115, 217, 0.04)"
     },
   ]
 
